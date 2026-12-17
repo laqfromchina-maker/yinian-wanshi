@@ -1,0 +1,23 @@
+{
+  "name": "yinian-wanshi",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "一念万世 · 双时间线修仙人生模拟器",
+  "author": "laqfromchina-maker",
+  "license": "MIT",
+  "homepage": "https://github.com/laqfromchina-maker/yinian-wanshi#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laqfromchina-maker/yinian-wanshi.git"
+  },
+  "bugs": "https://github.com/laqfromchina-maker/yinian-wanshi/issues",
+  "keywords": ["xianxia", "life-simulator", "text-game", "offline-first", "cultivation"],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/engine.test.mjs tests/release.test.mjs",
+    "start": "node serve.mjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "engines": { "node": ">=20" }
+}

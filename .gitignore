@@ -1,0 +1,22 @@
+# Local settings, temporary exports and build tools
+.env
+.env.*
+.npmrc
+*.key
+*.pem
+*.p12
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+coverage/
+.vscode/
+.idea/
+playwright-report/
+test-results/
+screenshots/
+release/
+*.zip
+一念万世-*.json
+# dist/index.html is intentionally tracked so a fresh checkout is playable.
